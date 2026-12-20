@@ -1,16 +1,16 @@
 {
   "item": {
-    "id": "979890199724",
+    "id": "979859118621",
     "restype": "watchface",
     "name": "鸣潮表盘 第一弹",
     "description": "使用鸣潮官方图库打造的鸣潮表盘系列第一弹！\n注：目前仅适配小米手环 10/11\n第一弹中包含的角色：忌炎、吟霖、今汐、长离、折枝、相里要、守岸人、椿、柯莱塔、洛可可\n持续更新中，后续将通过多个包覆盖鸣潮内所有限定5星角色\n兼容AOD息屏显示",
     "preview": [
-      "media/preview-01-1.png",
-      "media/preview-01-2.png",
-      "media/preview-01-3.png",
-      "media/preview-01-4.png",
-      "media/preview-01-5.png",
-      "media/preview-01-6.png"
+      "media/preview-01-1.webp",
+      "media/preview-01-2.webp",
+      "media/preview-01-3.webp",
+      "media/preview-01-4.webp",
+      "media/preview-01-5.webp",
+      "media/preview-01-6.webp"
     ],
     "icon": "media/icon-01.png",
     "cover": "media/cover-01.jpg",
